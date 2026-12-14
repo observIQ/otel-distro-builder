@@ -11,6 +11,11 @@ versions:
   # while contrib modules (github.com/open-telemetry/opentelemetry-collector-contrib/...) use v0.x.
   # Formula: core = 1.(contrib_minor - 94).patch
 
+  "0.167.0":
+    core: "1.73.0"
+    supervisor: "0.167.0"
+    builder: "0.167.0"
+    go: "1.26.0"
   "0.166.0":
     core: "1.72.0"
     supervisor: "0.166.0"
